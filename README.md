@@ -1,2 +1,0 @@
-# Fashion-
-Fashion website assignment 
